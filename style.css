@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100%;
+    background: hsl(158, 32%, 88%);
+    height: 100%;
+}
+
+h1{
+  padding: 10px 40px;
+  background: #242146;
+}
+
+header {
+  background: #333;
+  padding: 20px;
+}
+
+header a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+p{ 
+    background: #070158;
+    color: white;
+    font-size: 30px;
+    padding: 25px;
+    
+}
+.botaoPortfolio{
+    padding-left: 45%;
+    color: white;
+    font-size: 28px;
+}
+
+.section{
+
+    background:#070158 ;
+    color: white;
+    font-size: 30px;
+    padding: 15px;
+
+}
+
+h4{
+    background: #070139 ;
+    color: white;
+    font-size: 32px;
+    padding: 15px;
+}
+
+.contact{
+    background: black;
+    color: white;
+    font-size: 20px;
+    width: 400px;
+    margin: 150px auto;
+    padding: 20px;
+    display: block;
+
+}
+.sobre{
+  border-radius: 0 0 15px 15px;
+}
