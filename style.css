@@ -1,18 +1,22 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 
 }
-body{
-    width: 100%;
-    background: hsl(158, 32%, 88%);
-    height: 100%;
+
+/*
+body {
+  width: 100%;
+  background: white;
+  height: 100%;
 }
 
-h1{
+
+h1 {
   padding: 10px 40px;
   background: #242146;
+  color: white;
 }
 
 header {
@@ -31,45 +35,190 @@ header a:hover {
   text-decoration: underline;
 }
 
-p{ 
-    background: #070158;
-    color: white;
-    font-size: 30px;
-    padding: 25px;
-    
-}
-.botaoPortfolio{
-    padding-left: 45%;
-    color: white;
-    font-size: 28px;
-}
+p {
+  background: #070158;
+  color: white;
+  font-size: 36px;
+  padding: 25px;
+  border-radius: 26px;
 
-.section{
 
-    background:#070158 ;
-    color: white;
-    font-size: 30px;
-    padding: 15px;
 
 }
 
-h4{
-    background: #070139 ;
-    color: white;
-    font-size: 32px;
-    padding: 15px;
+.mudar-cor-de-fundo{
+
+
+  color: #000000;
+  font-size: 28px;
+  border: 3px solid #200;
+  display: flex;
+  background: #070158;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  margin: 20px auto;
+  border-radius: 26px;
 }
 
-.contact{
-    background: black;
-    color: white;
-    font-size: 20px;
-    width: 400px;
-    margin: 150px auto;
-    padding: 20px;
-    display: block;
+.section {
+
+  background: #070158;
+  color: white;
+  font-size: 30px;
+  padding: 15px;
 
 }
-.sobre{
+
+h4 {
+  background: #1b04e7;
+  color: white;
+  font-size: 32px;
+  padding: 15px;
+}
+
+.contact {
+  background: rgba(214, 178, 238, 0.418);
+  color: white;
+  font-size: 20px;
+  width: 400px;
+  margin: 150px auto;
+  padding: 20px;
+  display: block;
+
+}
+
+.sobre {
   border-radius: 0 0 15px 15px;
+}
+
+.conteiner {
+  background: rgba(214, 178, 238, 0.418);
+
+}*/
+
+
+body {
+  width: 100%;
+  background: white;
+  height: 100%;
+}
+
+
+header {
+  background: #333;
+  padding: 20px;
+}
+
+header a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+.conteiner {
+  width: 800px;
+  height: 800px;
+  background: rgba(214, 178, 238, 0.418);
+  display: flex;
+  flex-direction: column;
+  margin: 100px auto;
+  border: 3px solid rgb(113, 248, 2);
+  border-radius: 26px;
+  padding: 25px;
+
+}
+
+p,
+.section {
+  list-style: none;
+  display: flex;
+  background: #070158;
+  color: white;
+  font-size: 20px;
+  padding: 25px;
+  border-radius: 26px;
+  margin: 80px auto;
+  width: 700px;
+  height: 600px;
+
+}
+
+h1,
+h4 {
+
+
+  display: flex;
+  background: #1b04e7;
+  color: white;
+  font-size: 32px;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  margin: 10px auto;
+  width: 750px;
+  height: 100px;
+  border-radius: 15px 15px 0 0;
+}
+
+#msg {
+  width: 500px;
+  height: 80px;
+
+}
+
+.contact {
+
+  background: rgba(214, 178, 238, 0.418);
+  color: white;
+  font-size: 20px;
+  width: 700px;
+  margin: 80px auto;
+  padding: 20px;
+  display: block;
+
+}
+
+.fundo-escuro {
+  color: rgb(113, 248, 2);
+  font-size: 20px;
+  display: flex;
+  background: #070158;
+  position: absolute;
+  right: 20px;
+  margin: 3px auto;
+  border-radius: 26px;
+  padding: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+
+input {
+  width: 400px;
+  height: 40px;
+  padding: 10px;
+
+}
+
+textarea {
+  width: 500px;
+  height: 100px;
+  padding: 10px;
+}
+
+button {
+  color: rgb(113, 248, 2);
+  font-size: 20px;
+  background: #070158;
+  right: 20px;
+  border-radius: 26px;
+  padding: 10px;
+  cursor: pointer;
+
 }
