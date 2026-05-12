@@ -193,7 +193,7 @@ h4 {
   right: 20px;
   margin: 3px auto;
   border-radius: 26px;
-  padding: 10px;
+  padding: 5px;
   box-sizing: border-box;
   cursor: pointer;
 }
@@ -220,5 +220,78 @@ button {
   border-radius: 26px;
   padding: 10px;
   cursor: pointer;
+
+}
+
+@media screen and (max-width: 600px) {
+
+
+  header a {
+    width: 100%;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  h1,
+  h4 {
+
+
+    display: flex;
+    background: #1b04e7;
+    color: white;
+    font-size: 22px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 10px auto;
+    width: 90%;
+    height: 50px;
+    border-radius: 15px 15px 0 0;
+  }
+
+  .fundo-escuro {
+
+    font-size: 10px;
+    right: 10px;
+    padding: 5px;
+    background: #1b04e7;
+
+  }
+
+  .conteiner {
+     margin: 50px auto;
+    width: 100%;
+    height: auto;
+    ;
+  }
+
+  p,
+  .section,.contact {
+    font-size: 15px;
+    width: 100%;
+    height: auto;
+
+
+  }
+
+  input {
+  width: 200px;
+  height: 40px;
+  padding: 5px;
+
+}
+
+textarea {
+  width: 300px;
+  height: 100px;
+  padding: 5px;
+}
+
+#msg {
+  width: 200px;
+  height: 70px;
+
+}
 
 }
