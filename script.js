@@ -1,25 +1,18 @@
 // validação do formulário
 
-const modoEscuro = document.querySelector("body")
-const botao= document.querySelector(".fundo-escuro")
+const body = document.querySelector("body");
+const botao = document.querySelector(".fundo-escuro");
 
 function mudarCorDeFundo() {
 
-  if (modoEscuro.style.backgroundColor === "black") {
-    modoEscuro.style.backgroundColor = "white";
+    body.classList.toggle("modo-escuro");
 
-     botao.innerHTML = "modo escuro"
-
-
-  } else {
-    modoEscuro.style.backgroundColor = "black";
-
-    botao.innerHTML = "modo claro"
-
-
-  }
+    if (body.classList.contains("modo-escuro")) {
+        botao.innerHTML = "Modo claro";
+    } else {
+        botao.innerHTML = "Modo escuro";
+    }
 }
-
 document.addEventListener("DOMContentLoaded", function () {
 
   const form = document.getElementById("formContato");
